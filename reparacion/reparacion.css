@@ -1,35 +1,21 @@
 /* estilos propios del modulo estado de reparacion */
 
-.tablaReparaciones {
+.tabla {
     margin-top: 20px;
-    overflow-x: auto;
 }
 
-.tablaReparaciones td,
-.tablaReparaciones th {
-    padding: 12px 10px;
-    font-size: 14px;
-}
+/* color de cada estado: e0 = Recibido ... e3 = Entregado */
 
-.botonChico {
-    height: 36px;
-    padding: 0 14px;
-}
-
-/* etiqueta de color segun el estado (e0 = Recibido ... e3 = Entregado) */
-
-.estadoBadge {
+.estado {
     padding: 4px 12px;
     border-radius: 20px;
-    font-size: 13px;
     font-weight: bold;
-    white-space: nowrap;
 }
 
 .e0 { color: #9db6ff; background-color: #17204a; }
 .e1 { color: #fcd34d; background-color: #2a230b; }
 .e2 { color: #6ee7a0; background-color: #0f2a1c; }
-.e3 { color: #a3aed0; background-color: #0c1a14; }
+.e3 { color: #a3aed0; background-color: #1c2440; }
 
 /* modal (igual que en clases: oculto, ocupa toda la pantalla y centra el contenido) */
 
@@ -48,8 +34,4 @@
 .modalContenido {
     width: 100%;
     max-width: 420px;
-}
-
-.modalContenido h2 {
-    margin-top: 0;
 }

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizador - DUALSHOCK-LAB</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="cotizador.css">
+</head>
+
+<body>
+
+    <nav class="sidebar">
+        <h2>🎮<br>DUALSHOCK-LAB</h2>
+        <div class="menu">
+            <a href="../dashboard/dashboard.html">Inicio</a>
+            <a href="../productos/ingresoProducto.html">Ingresar producto</a>
+            <a href="../inventario/inventario.html">Inventario</a>
+            <a href="../servicios/servicios.html">Servicios</a>
+            <a href="../agendamientos/agendamientos.html">Agendamientos</a>
+            <a href="../reparacion/reparacion.html">Estado de reparación</a>
+            <a href="../cotizador/cotizador.html" class="activo">Cotizador</a>
+            <a href="../login/login.html" id="cerrarSesion">Cerrar sesión</a>
+        </div>
+    </nav>
+
+    <main class="contenido">
+        <h1>Cotizador</h1>
+        <p>Calcula cuánto le cuesta al cliente un servicio antes de recibir su equipo</p>
+
+        <div class="card cotizador">
+            <div class="campo">
+                <label for="servicio">Servicio</label>
+                <!-- el value de cada opcion es el precio del servicio -->
+                <select id="servicio">
+                    <option value="">Seleccione el servicio</option>
+                    <option value="25000">Mantención y limpieza - $25000</option>
+                    <option value="50000">Reparación de consola - $50000</option>
+                    <option value="20000">Reparación de PC y notebook - $20000</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="cantidad">Cantidad de equipos</label>
+                <input type="number" id="cantidad" placeholder="1">
+            </div>
+
+            <button class="botonGuardar" type="button" id="botonCalcular">Calcular</button>
+        </div>
+
+        <!-- MODAL -->
+        <div class="modal" id="modal">
+            <div class="card modalContenido">
+                <h2>Total a cobrar</h2>
+                <p class="total" id="total"></p>
+                <button class="botonGuardar" type="button" id="botonCerrar">Cerrar</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="cotizador.js"></script>
+</body>
+
+</html>

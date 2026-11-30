@@ -20,6 +20,7 @@
             <a href="../servicios/servicios.html">Servicios</a>
             <a href="../agendamientos/agendamientos.html">Agendamientos</a>
             <a href="../reparacion/reparacion.html" class="activo">Estado de reparación</a>
+            <a href="../cotizador/cotizador.html">Cotizador</a>
             <a href="../login/login.html" id="cerrarSesion">Cerrar sesión</a>
         </div>
     </nav>
@@ -30,17 +31,15 @@
 
         <button class="botonGuardar" type="button" id="botonAbrirModal">+ Ingresar equipo</button>
 
-        <div class="card tablaReparaciones">
+        <div class="card tabla">
             <table>
                 <thead>
                     <tr>
                         <th>N°</th>
                         <th>Cliente</th>
                         <th>Equipo</th>
-                        <th>Trabajo</th>
                         <th>Técnico</th>
                         <th>Estado</th>
-                        <th>Ingreso</th>
                         <th></th>
                     </tr>
                 </thead>
@@ -61,13 +60,6 @@
                 <div class="campo">
                     <label for="equipo">Equipo</label>
                     <input type="text" id="equipo" placeholder="PlayStation 5">
-                </div>
-
-                <div class="campo">
-                    <label for="trabajo">Tipo de trabajo</label>
-                    <select id="trabajo">
-                        <option value="">Seleccione el trabajo</option>
-                    </select>
                 </div>
 
                 <div class="campo">
