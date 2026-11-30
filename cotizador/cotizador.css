@@ -1,0 +1,38 @@
+/* estilos propios del modulo cotizador */
+
+.cotizador {
+    margin-top: 20px;
+    max-width: 420px;
+}
+
+.botonGuardar {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* modal (igual que en clases: oculto, ocupa toda la pantalla y centra el contenido) */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(4, 7, 18, 0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modalContenido {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* el total en grande y verde */
+
+.total {
+    font-size: 44px;
+    font-weight: bold;
+    color: #6ee7a0;
+}
