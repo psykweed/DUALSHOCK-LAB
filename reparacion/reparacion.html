@@ -25,74 +25,69 @@
     </nav>
 
     <main class="contenido">
-        <div class="encabezado">
-            <div>
-                <h1>Estado de reparación</h1>
-                <p class="textoSecundario">Equipos recibidos o agendados y el técnico a cargo de cada uno</p>
-            </div>
-            <button class="botonGuardar" type="button" id="botonIngresar">+ Ingresar equipo</button>
-        </div>
+        <h1>Estado de reparación</h1>
+        <p>Equipos que llegan al taller y el técnico a cargo de cada uno</p>
 
+        <button class="botonGuardar" type="button" id="botonAbrirModal">+ Ingresar equipo</button>
 
         <div class="card tablaReparaciones">
             <table>
                 <thead>
-                    <tr><th>N°</th><th>Cliente</th><th>Equipo</th><th>Trabajo</th><th>Técnico</th><th>Estado</th><th>Ingreso</th><th></th></tr>
+                    <tr>
+                        <th>N°</th>
+                        <th>Cliente</th>
+                        <th>Equipo</th>
+                        <th>Trabajo</th>
+                        <th>Técnico</th>
+                        <th>Estado</th>
+                        <th>Ingreso</th>
+                        <th></th>
+                    </tr>
                 </thead>
                 <tbody id="tablaReparaciones"></tbody>
             </table>
         </div>
-    </main>
 
-    <!-- MODAL: el mismo formulario sirve para ingresar y para gestionar -->
-    <div class="fondoModal" id="fondoModal">
-        <form class="card modal" id="formularioModal">
-            <h2 id="tituloModal">Ingresar equipo</h2>
+        <!-- MODAL -->
+        <div class="modal" id="modal">
+            <div class="card modalContenido">
+                <h2>Ingresar equipo</h2>
 
-            <div class="fila">
                 <div class="campo">
                     <label for="cliente">Nombre del cliente</label>
                     <input type="text" id="cliente">
                 </div>
+
                 <div class="campo">
                     <label for="equipo">Equipo</label>
-                    <input type="text" id="equipo">
+                    <input type="text" id="equipo" placeholder="PlayStation 5">
                 </div>
+
                 <div class="campo">
                     <label for="trabajo">Tipo de trabajo</label>
-                    <select id="trabajo"><option value="">Seleccione el trabajo</option></select>
+                    <select id="trabajo">
+                        <option value="">Seleccione el trabajo</option>
+                    </select>
                 </div>
+
                 <div class="campo">
                     <label for="tecnico">Técnico</label>
-                    <select id="tecnico"><option value="">Sin asignar</option></select>
+                    <select id="tecnico">
+                        <option value="">Seleccione el técnico</option>
+                        <option value="Nicolás">Nicolás</option>
+                        <option value="Absalom">Absalom</option>
+                        <option value="Jesús">Jesús</option>
+                        <option value="Manuel">Manuel</option>
+                    </select>
+                </div>
+
+                <div class="botones">
+                    <button class="botonSecundario" type="button" id="botonCerrar">Cerrar</button>
+                    <button class="botonGuardar" type="button" id="botonGuardar">Guardar</button>
                 </div>
             </div>
-
-            <div class="campo">
-                <label for="falla">Falla informada por el cliente</label>
-                <input type="text" id="falla">
-            </div>
-
-            <!-- solo se muestra al gestionar -->
-            <div id="bloqueEstado">
-                <div class="fila">
-                    <div class="campo">
-                        <label for="estado">Nuevo estado</label>
-                        <select id="estado"><option value="">Dejar el estado actual</option></select>
-                    </div>
-                    <div class="campo">
-                        <label for="nota">Nota del técnico (opcional)</label>
-                        <input type="text" id="nota">
-                    </div>
-                </div>
-            </div>
-
-            <div class="botones">
-                <button class="botonSecundario" type="button" id="botonCancelar">Cancelar</button>
-                <button class="botonGuardar" type="submit">Guardar</button>
-            </div>
-        </form>
-    </div>
+        </div>
+    </main>
 
     <script src="reparacion.js"></script>
 </body>
