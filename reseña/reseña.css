@@ -1,0 +1,115 @@
+.paginaResenas {
+    max-width: 800px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 28px 24px;
+}
+
+.volverLogin {
+    display: block;
+    margin-bottom: 28px;
+    color: #a3aed0;
+    text-align: center;
+    text-decoration: none;
+}
+
+.encabezadoResenas {
+    margin: 24px 0 32px;
+    text-align: center;
+}
+
+.encabezadoResenas p,
+.textoSecundario {
+    margin: 16px 0;
+    color: #a3aed0;
+}
+
+.encabezadoResenas .botonGuardar {
+    margin-top: 12px;
+}
+
+.listaResenas {
+    display: grid;
+    gap: 16px;
+}
+
+.tarjetaResena {
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.estrellasResena {
+    color: #ffd166;
+}
+
+.servicioResena,
+.fechaResena {
+    color: #a3aed0;
+}
+
+.modal {
+    position: fixed;
+    z-index: 10;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgb(0 0 0 / 70%);
+}
+
+.modal[aria-hidden="false"] {
+    display: flex;
+}
+
+.modalContenido {
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+#formularioResena label {
+    display: block;
+    margin: 16px 0 8px;
+}
+
+#formularioResena select,
+#formularioResena textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #3d6bff;
+    border-radius: 6px;
+    background-color: #10131e;
+    color: #dbe3ff;
+}
+
+#formularioResena textarea {
+    resize: vertical;
+}
+
+#formularioResena small {
+    color: #a3aed0;
+}
+
+#formularioResena .botones button {
+    flex: 1;
+    margin-top: 0;
+}
+
+.mensajeValidacion {
+    min-height: 20px;
+    color: #ff9a9a;
+}
+
+@media (max-width: 600px) {
+    .paginaResenas {
+        padding: 20px 16px;
+    }
+
+    .modalContenido {
+        padding: 20px;
+    }
+}
