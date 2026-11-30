@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opiniones - DUALSHOCK-LAB</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="reseña.css">
+</head>
+
+<body>
+    <main class="paginaResenas">
+        <a class="volverLogin" href="../login/login.html">← Volver al inicio de sesión</a>
+        <header class="encabezadoResenas">
+            <div class="logo">🎮 DUALSHOCK-LAB</div>
+            <h1>Opiniones de nuestros clientes</h1>
+            <p>Conoce las experiencias de quienes confiaron sus equipos a nuestro servicio técnico.</p>
+            <button class="botonGuardar" type="button" id="botonAbrirModal">Agregar calificación</button>
+        </header>
+
+        <section class="listaResenas" id="listaResenas" aria-label="Reseñas de clientes"></section>
+
+        <div class="modal" id="modal" aria-hidden="true">
+            <form class="card modalContenido" id="formularioResena" role="dialog" aria-modal="true"
+                aria-labelledby="tituloModal">
+                <h2 id="tituloModal">Agregar calificación</h2>
+
+                <div class="campo">
+                    <label for="nombreResena">Nombre</label>
+                    <input type="text" id="nombreResena" placeholder="Tu nombre">
+                </div>
+
+                <div class="campo">
+                    <label for="servicioResena">Tipo de servicio</label>
+                    <select id="servicioResena">
+                        <option value="">Seleccione un servicio</option>
+                        <option value="Mantención y limpieza">Mantención y limpieza</option>
+                        <option value="Reparación de consola">Reparación de consola</option>
+                        <option value="Reparación de PC y notebook">Reparación de PC y notebook</option>
+                        <option value="Diagnóstico">Diagnóstico</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="opinionResena">Opinión</label>
+                    <textarea id="opinionResena" rows="4" placeholder="Cuéntanos cómo fue tu experiencia"></textarea>
+                </div>
+
+                <p class="mensajeValidacion" id="mensajeValidacion" aria-live="polite"></p>
+
+                <div class="botones">
+                    <button class="botonSecundario" type="button" id="botonCerrarModal">Cerrar</button>
+                    <button class="botonGuardar" type="submit">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="reseña.js"></script>
+</body>
+
+</html>
