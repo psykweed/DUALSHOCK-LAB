@@ -1,0 +1,82 @@
+/* estilos propios del modulo estado de reparacion */
+
+.textoSecundario {
+    color: #a3aed0;
+}
+
+.encabezado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* tabla */
+
+.tablaReparaciones {
+    padding: 8px 16px;
+    overflow-x: auto;
+}
+
+.tablaReparaciones td,
+.tablaReparaciones th {
+    padding: 12px 10px;
+    font-size: 14px;
+}
+
+.botonChico {
+    height: 36px;
+    padding: 0 16px;
+}
+
+/* etiquetas de colores, una por estado (e0 = Sin asignar ... e5 = Entregado) */
+
+.estadoBadge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.e0 { color: #c3cbe3; background-color: #1a2244; }
+.e1 { color: #9db6ff; background-color: #17204a; }
+.e2 { color: #fcd34d; background-color: #2a230b; }
+.e3 { color: #fdba74; background-color: #2d1a0c; }
+.e4 { color: #6ee7a0; background-color: #0f2a1c; }
+.e5 { color: #a3aed0; background-color: #0c1a14; }
+
+/* modal */
+
+.fondoModal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(4, 7, 18, 0.8);
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px;
+    overflow-y: auto;
+}
+
+.modal {
+    width: 100%;
+    max-width: 620px;
+}
+
+.modal h2 {
+    margin: 0 0 16px;
+}
+
+.modal .fila {
+    row-gap: 0;
+}
+
+.botones {
+    justify-content: flex-end;
+}
