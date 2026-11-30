@@ -4,3 +4,39 @@
     width: 100%;
     margin-top: 10px;
 }
+
+.invitacionResenas {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #26315e;
+    text-align: center;
+}
+
+.invitacionResenas p {
+    margin: 0 0 12px;
+    color: #a3aed0;
+    font-size: 14px;
+}
+
+.botonCalificar {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 16px;
+    border-radius: 8px;
+    background-color: #3d6bff;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.botonCalificar:hover {
+    background-color: #3158d4;
+}
+
+.botonCalificar:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
