@@ -24,86 +24,129 @@ const RESENAS_INICIALES = [
 const modalResena = document.getElementById("modal");
 const formularioResena = document.getElementById("formularioResena");
 
+// guardar las resenas iniciales si no existen datos
 if (localStorage.getItem(CLAVE_RESENAS) === null) {
     guardarResenas(RESENAS_INICIALES);
 }
 
 mostrarResenas();
 
+// abrir el modal
 document.getElementById("botonAbrirModal").addEventListener("click", function () {
     modalResena.classList.add("abierto");
     modalResena.setAttribute("aria-hidden", "false");
     document.getElementById("nombreResena").focus();
 });
 
+// cerrar el modal con el boton
 document.getElementById("botonCerrarModal").addEventListener("click", cerrarModal);
 
+// cerrar el modal al presionar fuera
 modalResena.addEventListener("click", function (event) {
     if (event.target === modalResena) {
         cerrarModal();
     }
 });
 
+// cerrar el modal con escape
 document.addEventListener("keydown", function (event) {
     if (event.key === "Escape" && modalResena.classList.contains("abierto")) {
         cerrarModal();
     }
 });
 
+// guardar una nueva resena
 formularioResena.addEventListener("submit", function (event) {
     event.preventDefault();
 
     const nombre = document.getElementById("nombreResena").value.trim();
     const servicio = document.getElementById("servicioResena").value;
     const opinion = document.getElementById("opinionResena").value.trim();
-    const mensaje = document.getElementById("mensajeValidacion");
 
+    // validar que el nombre no este vacio
+    if (nombre === "") {
+        alert("Debes ingresar tu nombre.");
+        return;
+    }
+
+    // validar la cantidad de caracteres del nombre
     if (validarNombre(nombre) === false) {
-        mensaje.textContent = "Escribe tu nombre para guardar la calificación.";
+        alert("El nombre debe tener al menos 3 caracteres.");
         return;
     }
 
+    // validar que seleccione un servicio
+    if (validarServicio(servicio) === false) {
+        alert("Debes seleccionar un tipo de servicio.");
+        return;
+    }
+
+    // validar que la opinion no este vacia
+    if (opinion === "") {
+        alert("Debes escribir una opinión.");
+        return;
+    }
+
+    // validar la cantidad de caracteres de la opinion
     if (validarOpinion(opinion) === false) {
-        mensaje.textContent = "Escribe tu opinión para guardar la calificación.";
+        alert("La opinión debe tener entre 10 y 300 caracteres.");
         return;
     }
 
+    // agregar la nueva resena
     const resenas = leerResenas();
+
     resenas.unshift({
         nombre: nombre,
-        servicio: servicio || "Servicio técnico",
+        servicio: servicio,
         opinion: opinion,
         fecha: new Date().toLocaleDateString("es-CL")
     });
 
+    // guardar y mostrar las resenas
     guardarResenas(resenas);
     mostrarResenas();
+
+    // limpiar el formulario y cerrar el modal
     formularioResena.reset();
-    mensaje.textContent = "";
     cerrarModal();
+
+    // mensaje de confirmacion
+    alert("¡Reseña guardada correctamente! Gracias por tu opinión.");
 });
 
+// validar nombre
 function validarNombre(nombre) {
-    return nombre !== "";
+    return nombre.length >= 3;
 }
 
+// validar servicio
+function validarServicio(servicio) {
+    return servicio !== "";
+}
+
+// validar opinion
 function validarOpinion(opinion) {
-    return opinion !== "";
+    return opinion.length >= 10 && opinion.length <= 300;
 }
 
+// recuperar las resenas del local storage
 function leerResenas() {
     return JSON.parse(localStorage.getItem(CLAVE_RESENAS));
 }
 
+// guardar las resenas en el local storage
 function guardarResenas(resenas) {
     localStorage.setItem(CLAVE_RESENAS, JSON.stringify(resenas));
 }
 
+// mostrar las tarjetas de las resenas
 function mostrarResenas() {
     const lista = document.getElementById("listaResenas");
     lista.textContent = "";
 
     leerResenas().forEach(function (resena) {
+
         const tarjeta = document.createElement("article");
         tarjeta.className = "card tarjetaResena";
 
@@ -131,6 +174,7 @@ function mostrarResenas() {
     });
 }
 
+// cerrar el modal
 function cerrarModal() {
     modalResena.classList.remove("abierto");
     modalResena.setAttribute("aria-hidden", "true");
