@@ -19,6 +19,7 @@
             <a href="../inventario/inventario.html">Inventario</a>
             <a href="../servicios/servicios.html">Servicios</a>
             <a href="../agendamientos/agendamientos.html" class="activo">Agendamientos</a>
+            <a href="../reparacion/reparacion.html">Estado de reparación</a>
             <a href="../login/login.html" id="cerrarSesion">Cerrar sesión</a>
         </div>
     </nav>
@@ -46,23 +47,57 @@
                     <select id="servicioSelect"></select>
                 </div>
                 <div class="campo">
-                    <label for="fechaCita">Fecha</label>
-                    <input type="date" id="fechaCita">
+                    <label for="fechaSelect">Fecha</label>
+                    <select id="fechaSelect">
+                        <option value="">Seleccione fecha</option>
+                        <option value="2026-11-27">Viernes 27-11-2026</option>
+                        <option value="2026-11-30">Lunes 30-11-2026</option>
+                        <option value="2026-12-01">Martes 01-12-2026</option>
+                        <option value="2026-12-02">Miércoles 02-12-2026</option>
+                        <option value="2026-12-03">Jueves 03-12-2026</option>
+                        <option value="2026-12-04">Viernes 04-12-2026</option>
+                        <option value="2026-12-07">Lunes 07-12-2026</option>
+                        <option value="2026-12-08">Martes 08-12-2026</option>
+                        <option value="2026-12-09">Miércoles 09-12-2026</option>
+                        <option value="2026-12-10">Jueves 10-12-2026</option>
+                        <option value="2026-12-11">Viernes 11-12-2026</option>
+                        <option value="2026-12-14">Lunes 14-12-2026</option>
+                        <option value="2026-12-15">Martes 15-12-2026</option>
+                        <option value="2026-12-16">Miércoles 16-12-2026</option>
+                        <option value="2026-12-17">Jueves 17-12-2026</option>
+                        <option value="2026-12-18">Viernes 18-12-2026</option>
+                        <option value="2026-12-21">Lunes 21-12-2026</option>
+                        <option value="2026-12-22">Martes 22-12-2026</option>
+                        <option value="2026-12-23">Miércoles 23-12-2026</option>
+                        <option value="2026-12-24">Jueves 24-12-2026</option>
+                        <option value="2026-12-25">Viernes 25-12-2026</option>
+                        <option value="2026-12-28">Lunes 28-12-2026</option>
+                        <option value="2026-12-29">Martes 29-12-2026</option>
+                        <option value="2026-12-30">Miércoles 30-12-2026</option>
+                        <option value="2026-12-31">Jueves 31-12-2026</option>
+                    </select>
                 </div>
             </div>
 
             <div class="fila">
                 <div class="campo">
                     <label for="horaSelect">Hora</label>
-                    <select id="horaSelect"></select>
+                    <select id="horaSelect">
+                        <option value="">Seleccione hora</option>
+                        <option value="10:00">10:00</option>
+                        <option value="11:00">11:00</option>
+                        <option value="12:00">12:00</option>
+                        <option value="13:00">13:00</option>
+                        <option value="14:00">14:00</option>
+                        <option value="15:00">15:00</option>
+                        <option value="16:00">16:00</option>
+                        <option value="17:00">17:00</option>
+                    </select>
                 </div>
             </div>
 
-            <p id="mensajeAgendamiento"></p>
-
             <div class="botones">
                 <button class="botonGuardar" type="submit">Reservar hora</button>
-                <button class="botonSecundario" type="button" id="botonVolver">Volver al dashboard</button>
             </div>
 
         </form>
@@ -79,7 +114,6 @@
                             <th>Cliente</th>
                             <th>Correo</th>
                             <th>Servicio</th>
-                            <th>Acción</th>
                         </tr>
                     </thead>
                     <tbody id="tablaAgendamientos"></tbody>

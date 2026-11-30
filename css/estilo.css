@@ -152,35 +152,12 @@ select:focus {
     border-color: #3d6bff;
 }
 
-.inputError {
-    border-color: #ff7b7b;
-}
-
-.mensajeError {
-    color: #ff7b7b;
-    font-size: 13px;
-    margin: 6px 0 0;
-}
-
-.mensajeExito {
-    color: #4ade80;
-    font-size: 14px;
-    margin: 6px 0 0;
-}
-
 .formulariostyle {
     width: 100%;
     max-width: 400px;
     padding: 32px;
 }
 
-.formularioContenedor {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
 
 
 /* ===== BOTONES ===== */

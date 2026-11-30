@@ -19,6 +19,7 @@
             <a href="../inventario/inventario.html" class="activo">Inventario</a>
             <a href="../servicios/servicios.html">Servicios</a>
             <a href="../agendamientos/agendamientos.html">Agendamientos</a>
+            <a href="../reparacion/reparacion.html">Estado de reparación</a>
             <a href="../login/login.html" id="cerrarSesion">Cerrar sesión</a>
         </div>
     </nav>
@@ -66,8 +67,6 @@
                 </div>
             </div>
 
-            <p id="mensajeEdicion"></p>
-
             <div class="botones">
                 <button class="botonGuardar" type="submit">Guardar cambios</button>
                 <button class="botonSecundario" type="button" id="botonCancelarEdicion">Cancelar</button>
@@ -76,15 +75,10 @@
 
         <div class="card">
             <div class="barraBusqueda">
-                <input type="text" id="buscador" placeholder="Buscar por nombre o SKU...">
                 <button class="botonGuardar" type="button" id="botonIngresar">+ Ingresar producto</button>
             </div>
 
-            <p id="mensajeInventario"></p>
-            <p class="textoSecundario" id="contadorProductos"></p>
-            <p class="textoSecundario" id="mensajeVacio"></p>
-
-            <div class="tablaInventario" id="contenedorTabla">
+            <div class="tablaInventario">
                 <table>
                     <thead>
                         <tr>

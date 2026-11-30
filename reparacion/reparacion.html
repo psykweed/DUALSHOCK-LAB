@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estado de reparación - DUALSHOCK-LAB</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="reparacion.css">
+</head>
+
+<body>
+
+    <nav class="sidebar">
+        <h2>🎮<br>DUALSHOCK-LAB</h2>
+        <div class="menu">
+            <a href="../dashboard/dashboard.html">Inicio</a>
+            <a href="../productos/ingresoProducto.html">Ingresar producto</a>
+            <a href="../inventario/inventario.html">Inventario</a>
+            <a href="../servicios/servicios.html">Servicios</a>
+            <a href="../agendamientos/agendamientos.html">Agendamientos</a>
+            <a href="../reparacion/reparacion.html" class="activo">Estado de reparación</a>
+            <a href="../login/login.html" id="cerrarSesion">Cerrar sesión</a>
+        </div>
+    </nav>
+
+    <main class="contenido">
+        <div class="encabezado">
+            <div>
+                <h1>Estado de reparación</h1>
+                <p class="textoSecundario">Equipos recibidos o agendados y el técnico a cargo de cada uno</p>
+            </div>
+            <button class="botonGuardar" type="button" id="botonIngresar">+ Ingresar equipo</button>
+        </div>
+
+
+        <div class="card tablaReparaciones">
+            <table>
+                <thead>
+                    <tr><th>N°</th><th>Cliente</th><th>Equipo</th><th>Trabajo</th><th>Técnico</th><th>Estado</th><th>Ingreso</th><th></th></tr>
+                </thead>
+                <tbody id="tablaReparaciones"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- MODAL: el mismo formulario sirve para ingresar y para gestionar -->
+    <div class="fondoModal" id="fondoModal">
+        <form class="card modal" id="formularioModal">
+            <h2 id="tituloModal">Ingresar equipo</h2>
+
+            <div class="fila">
+                <div class="campo">
+                    <label for="cliente">Nombre del cliente</label>
+                    <input type="text" id="cliente">
+                </div>
+                <div class="campo">
+                    <label for="equipo">Equipo</label>
+                    <input type="text" id="equipo">
+                </div>
+                <div class="campo">
+                    <label for="trabajo">Tipo de trabajo</label>
+                    <select id="trabajo"><option value="">Seleccione el trabajo</option></select>
+                </div>
+                <div class="campo">
+                    <label for="tecnico">Técnico</label>
+                    <select id="tecnico"><option value="">Sin asignar</option></select>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="falla">Falla informada por el cliente</label>
+                <input type="text" id="falla">
+            </div>
+
+            <!-- solo se muestra al gestionar -->
+            <div id="bloqueEstado">
+                <div class="fila">
+                    <div class="campo">
+                        <label for="estado">Nuevo estado</label>
+                        <select id="estado"><option value="">Dejar el estado actual</option></select>
+                    </div>
+                    <div class="campo">
+                        <label for="nota">Nota del técnico (opcional)</label>
+                        <input type="text" id="nota">
+                    </div>
+                </div>
+            </div>
+
+            <div class="botones">
+                <button class="botonSecundario" type="button" id="botonCancelar">Cancelar</button>
+                <button class="botonGuardar" type="submit">Guardar</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="reparacion.js"></script>
+</body>
+
+</html>
