@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Técnicos - DUALSHOCK-LAB</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="tecnicos.css">
+</head>
+
+<body>
+
+    <nav class="sidebar">
+        <h2>🎮<br>DUALSHOCK-LAB</h2>
+        <div class="menu">
+            <a href="../dashboard/dashboard.html">Inicio</a>
+            <a href="../productos/ingresoProducto.html">Ingresar producto</a>
+            <a href="../inventario/inventario.html">Inventario</a>
+            <a href="../servicios/servicios.html">Servicios</a>
+            <a href="../agendamientos/agendamientos.html">Agendamientos</a>
+            <a href="../reparacion/reparacion.html">Estado de reparación</a>
+            <a href="../cotizador/cotizador.html">Cotizador</a>
+            <a href="../tecnicos/tecnicos.html" class="activo">Técnicos</a>
+            <a href="../login/login.html" id="cerrarSesion">Cerrar sesión</a>
+        </div>
+    </nav>
+
+    <main class="contenido">
+        <h1>Técnicos</h1>
+        <p>Registra a los técnicos del taller y revisa sus horas disponibles del día</p>
+
+        <button class="botonGuardar" type="button" id="botonAbrirRegistro">+ Registrar técnico</button>
+
+        <div class="card tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Teléfono</th>
+                        <th>Especialidad</th>
+                        <th>Horas disponibles hoy</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="tablaTecnicos"></tbody>
+            </table>
+        </div>
+
+        <!-- MODAL 1: registrar tecnico -->
+        <div class="modal" id="modalRegistro">
+            <div class="card modalContenido">
+                <h2>Registrar técnico</h2>
+
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Ana Pérez">
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo</label>
+                    <input type="text" id="correo" placeholder="ana@correo.cl">
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono (9 dígitos)</label>
+                    <input type="text" id="telefono" placeholder="912345678">
+                </div>
+
+                <div class="campo">
+                    <label for="especialidad">Especialidad</label>
+                    <select id="especialidad">
+                        <option value="">Seleccione especialidad</option>
+                        <option value="Consolas">Consolas</option>
+                        <option value="Computadores">Computadores</option>
+                        <option value="Electrónica">Electrónica</option>
+                        <option value="Software">Software</option>
+                    </select>
+                </div>
+
+                <div class="botones">
+                    <button class="botonSecundario" type="button" id="botonCerrarRegistro">Cerrar</button>
+                    <button class="botonGuardar" type="button" id="botonGuardarRegistro">Guardar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL 2: horario de trabajo del dia -->
+        <div class="modal" id="modalHorario">
+            <div class="card modalContenido">
+                <h2>Horario de hoy</h2>
+                <p class="subtitulo" id="textoTecnico"></p>
+
+                <div class="campo">
+                    <label for="horaDesde">Desde</label>
+                    <select id="horaDesde"></select>
+                </div>
+
+                <div class="campo">
+                    <label for="horaHasta">Hasta</label>
+                    <select id="horaHasta"></select>
+                </div>
+
+                <div class="botones">
+                    <button class="botonSecundario" type="button" id="botonCerrarHorario">Cerrar</button>
+                    <button class="botonGuardar" type="button" id="botonGuardarHorario">Guardar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="tecnicos.js"></script>
+</body>
+
+</html>
