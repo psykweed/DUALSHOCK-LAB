@@ -10,11 +10,6 @@
     align-items: center;
 }
 
-.barraBusqueda input {
-    flex: 1;
-    min-width: 220px;
-}
-
 .barraBusqueda button {
     margin: 0;
 }
@@ -41,16 +36,6 @@
     margin-top: 0;
 }
 
-/* mensajes (usan mensajeError o mensajeExito de estilo.css, los cambia el js) */
-#mensajeEdicion {
-    min-height: 18px;
-    margin: 0;
-}
-
-#mensajeInventario {
-    margin: 16px 0 0;
-}
-
 /* botones chicos de cada fila */
 .botonTabla {
     height: 34px;
@@ -63,14 +48,4 @@
 
 .botonTabla:hover {
     background-color: #3d6bff;
-}
-
-.botonEliminar {
-    border-color: #ff7b7b;
-    color: #ff7b7b;
-}
-
-.botonEliminar:hover {
-    background-color: #ff7b7b;
-    color: #0a0f1e;
 }
