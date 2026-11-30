@@ -33,9 +33,19 @@
     gap: 16px;
 }
 
-.tarjetaResenas {
+.tarjetaResena {
     max-width: 600px;
-    margin: 30px auto;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.estrellasResena {
+    color: #ffd166;
+}
+
+.servicioResena,
+.fechaResena {
+    color: #a3aed0;
 }
 
 .modal {
